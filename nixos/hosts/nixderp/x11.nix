@@ -2,6 +2,11 @@
   services = {
     # Enable the X11 windowing system.
     # You can disable this if you're only using the Wayland session.
+    desktopManager = {
+      cinnamon = {
+        enable = true;
+      };
+    };
     xserver = {
       enable = true;
       # Configure keymap in X11
@@ -17,7 +22,6 @@
       #    background = "/usr/local/share/images/1358524.png";
       #  };
       #};
-      desktopManager.cinnamon.enable = true;
     };
     displayManager = {
       defaultSession = "cinnamon";
