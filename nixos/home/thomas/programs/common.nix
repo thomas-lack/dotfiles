@@ -5,7 +5,7 @@
 
     # office
     libreoffice-qt
-    drawio
+    #drawio
     obsidian
 
     # communication

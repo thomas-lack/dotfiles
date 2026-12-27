@@ -7,7 +7,7 @@
 
     # office
     libreoffice-qt
-    drawio
+    #drawio
     obsidian
 
     # misc
